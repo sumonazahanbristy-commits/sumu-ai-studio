@@ -1,4 +1,4 @@
-name: Build APK
+name: Sumu Ai 
 on:
   push:
   workflow_dispatch:
@@ -19,6 +19,6 @@ jobs:
       - name: Build
         run: gradle -p project :app:assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
-        with:
-          name: SUMU-AI-STUDIO-apk
-          path: project/app/build/outputs/apk/debug/app-debug.apk
+        wi     path: project/app/build/outputs/apk/debug/app-debug.apk
+env:
+  
